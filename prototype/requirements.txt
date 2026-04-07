@@ -1,0 +1,4 @@
+chainlit
+openai-agents
+pydantic
+python-dotenv

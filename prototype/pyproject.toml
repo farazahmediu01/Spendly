@@ -1,0 +1,12 @@
+[project]
+name = "prototype"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chainlit>=2.9.6",
+    "openai-agents>=0.9.0",
+    "pydantic>=2.12.5",
+    "python-dotenv>=1.2.1",
+]
