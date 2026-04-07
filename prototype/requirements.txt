@@ -2,3 +2,5 @@ chainlit
 openai-agents
 pydantic
 python-dotenv
+groq
+matplotlib

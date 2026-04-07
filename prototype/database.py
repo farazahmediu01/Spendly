@@ -41,7 +41,19 @@ def generate_id() -> str:
     return f"EXP-{now.strftime('%Y%m%d')}-{str(int(now.timestamp()))[-4:]}"
 
 
-def insert_expense(data: dict) -> str:
+def execute_query(sql: str) -> list[dict]:
+    """Execute a SELECT query and return results as list of dicts."""
+    conn = get_connection()
+    try:
+        rows = conn.execute(sql).fetchall()
+        return [dict(r) for r in rows]
+    except Exception as e:
+        return [{"error": str(e)}]
+    finally:
+        conn.close()
+
+
+def insert_expense(data: dict, input_type: str = "text") -> str:
     now = datetime.now()
     expense_id = generate_id()
 
@@ -78,7 +90,7 @@ def insert_expense(data: dict) -> str:
         category,
         data.get("payment_method", "Unknown"),
         data.get("items", ""),
-        "text",
+        input_type,
         data.get("notes", ""),
         get_week_number(now),
         now.isoformat()
