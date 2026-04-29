@@ -1,0 +1,18 @@
+[project]
+name = "whatsapp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "fastapi[standard]>=0.136.1",
+    "groq>=1.2.0",
+    "httpx>=0.28.1",
+    "matplotlib>=3.10.9",
+    "openai>=2.32.0",
+    "openai-agents>=0.14.7",
+    "pydantic>=2.13.3",
+    "python-dotenv>=1.2.2",
+    "uvicorn[standard]>=0.46.0",
+]

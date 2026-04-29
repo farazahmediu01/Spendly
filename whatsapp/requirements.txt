@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+httpx
+aiosqlite
+openai
+openai-agents
+groq
+matplotlib
+pydantic
+python-dotenv
