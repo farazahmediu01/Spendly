@@ -27,7 +27,7 @@ Production WhatsApp Business API integration. Users message +92 307 2165616 to l
 |---|---|
 | UI | Chainlit (web chat) |
 | AI Framework | OpenAI Agents SDK |
-| AI Model | Gemini 2.0 Flash (via OpenAI-compatible endpoint) |
+| AI Model | Gemini 3 Flash Preview (via OpenAI-compatible endpoint) |
 | Voice | Groq Whisper v3 Large |
 | Vision | Gemini vision API (receipt/invoice extraction) |
 | Database | SQLite3 (single-user, synchronous) |
@@ -274,7 +274,7 @@ Spendly must understand and respond in both English and Urdu (Pakistan's nationa
 | Decision | Choice | Reason |
 |---|---|---|
 | AI Framework | OpenAI Agents SDK | Clean structured outputs via Pydantic |
-| AI Model | Gemini 2.0 Flash | Cost efficient, OpenAI-compatible endpoint |
+| AI Model | Gemini 3 Flash Preview | Cost efficient, OpenAI-compatible endpoint |
 | Voice | Groq Whisper v3 | Fast, accurate, free tier generous |
 | Backend | FastAPI (Python) | Async, reuses prototype logic |
 | Mobile | React Native + Expo | OTA updates, chat UI ecosystem, future iOS |
